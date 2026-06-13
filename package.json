@@ -1,0 +1,15 @@
+{
+  "name": "evfilter-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Build eth_getLogs filter ranges from block windows and topic lists",
+  "author": "orvi321",
+  "license": "MIT",
+  "bin": {
+    "evfilter": "src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --test --experimental-strip-types tests/"
+  }
+}
